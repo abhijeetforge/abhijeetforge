@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Abhijeet 👋
 
-<!--
-**abhijeetforge/abhijeetforge** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring AI/ML & Generative AI Engineer
 
-Here are some ideas to get you started:
+I'm a Computer Science Engineering student passionate
+about Artificial Intelligence and building real-world
+software applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Currently Learning
+- Python Programming
+- Machine Learning
+- Deep Learning
+- Generative AI
+- Large Language Models (LLMs)
+- AI Agents and RAG
+
+### Tech Stack
+- Python
+- Git & GitHub
+- VS Code
+
+### Current Goals
+- Build practical AI projects
+- Develop real-world GenAI applications
+- Strengthen problem-solving skills
+- Contribute to open-source projects
+
+### My Journey
+Currently building my foundations in AI/ML
+and Generative AI, one project at a time.
+
+---
